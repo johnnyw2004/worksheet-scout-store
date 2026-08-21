@@ -1,0 +1,20 @@
+=== SoR Phonics Mega Bundle - K-1st Grade ===
+Location: /home/team/shared/worksheets/sor-phonics-bundle/
+
+Cover Page:
+  - cover-page.pdf
+
+Worksheets (27 pages):
+  - Decodable Reading Passages (6): sor-passage-01 through 06.pdf
+  - Word Mapping (6): sor-mapping-01 through 06.pdf
+  - CVC Word Practice (6): sor-cvc-practice-01 through 06.pdf
+  - Phonemic Awareness (4): sor-pa-01 through 04.pdf
+  - Fluency Drills (4): sor-fluency-01 through 04.pdf
+  - Color by Code (1): [included somewhere?]
+
+Answer Keys (27 pages):
+  - Matching keys for all worksheets above
+
+Total: 27 worksheets + 27 answer keys + cover = 55 pages
+Target Price: $10.00 introductory bundle
+Product Type: "No Prep" PDF, Science of Reading aligned, K-1st Grade
